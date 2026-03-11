@@ -7,6 +7,8 @@ Pop OS Glassy Teal theme . Make your desktop glassy and cool for summers.
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8e883414-112a-4d71-bbd6-69d508472d25" />
 
 # Vs-code Theme
+## Please install tokyo night theme first via vs code extensions. Select light theme, then paste the provided custom vs code theme in your user settings.json file in vs code
+-> ctrl + shift + p -> search - user settings.json -> paste the content of provided file. 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/0feee923-8710-4a98-a2b4-ba8d45b6e962" />
 
 # Terminal Theme
