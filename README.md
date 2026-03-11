@@ -12,5 +12,5 @@ Pop OS Glassy Teal theme . Make your desktop glassy and cool for summers.
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/0feee923-8710-4a98-a2b4-ba8d45b6e962" />
 
 # Terminal Theme
-### To get transparent effect. Go to view in terminal , then settings , then decreace opacity.
+### To get transparent effect. Go to view in terminal , then settings , then decrease opacity.
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/581ee061-bb22-4e4e-8c7f-8ff42960b94b" />
